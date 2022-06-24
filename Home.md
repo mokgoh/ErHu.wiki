@@ -1,4 +1,4 @@
-Welcome to the ErHu wiki! 23 Jun 22
+Welcome to the ErHu wiki! Update on 24 Jun 22
 
 The following videos were exported from E-learning system as there are comments that they do not like to login to another system. Do feel free to comments, suggest if there is any errors, improvements and needs. 
 Here are some info that captured into videos. More to come later. 
@@ -12,3 +12,6 @@ Here are some info that captured into videos. More to come later.
 8.	Practice 1 20 https://youtu.be/6aj5lVONnZw
 9.	Erhu bridge https://youtu.be/yaKIsT_kE5Y
 10.	Erhu makers https://youtu.be/qel1he7jlQw
+
+24 Jun 22 lesson https://youtu.be/Q-8g7krNx98 - D major open string
+
