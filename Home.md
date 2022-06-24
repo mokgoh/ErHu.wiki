@@ -14,4 +14,5 @@ Here are some info that captured into videos. More to come later.
 10.	Erhu makers https://youtu.be/qel1he7jlQw
 
 24 Jun 22 lesson https://youtu.be/Q-8g7krNx98 - D major open string
+24 Jun 22 Wailing Waters River of Sorrow 江河水 demo https://youtu.be/o6-I523EAI8
 
