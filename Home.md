@@ -13,7 +13,6 @@ Here are some info that captured into videos. More to come later.
 6.	Practice 1 20 https://youtu.be/6aj5lVONnZw
 7.	Erhu bridge https://youtu.be/yaKIsT_kE5Y
 9.	Erhu makers https://youtu.be/qel1he7jlQw
-
-24 Jun 22 lesson https://youtu.be/Q-8g7krNx98 - D major open string
-24 Jun 22 Wailing Waters River of Sorrow 江河水 demo https://youtu.be/o6-I523EAI8
+10.     24 Jun 22 lesson https://youtu.be/Q-8g7krNx98 - D major open string
+11.     24 Jun 22 Wailing Waters River of Sorrow 江河水 demo https://youtu.be/o6-I523EAI8
 
