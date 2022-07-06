@@ -17,7 +17,8 @@ Here are some info that captured into videos. More to come later.
 10.	Erhu makers https://youtu.be/qel1he7jlQw
 11.	24 Jun 22 lesson https://youtu.be/Q-8g7krNx98 D major open string
 12.	25 Jun 22 Wailing Waters River of Sorrow 江河水 demo https://youtu.be/KibBtoHN-CY 
-13.     6 Jul 22 [2022中国音乐周] Erhu Overview from NAFA https://www.facebook.com/watch/live/ref=notif&v=1433909133747924&notif_id=1657020676016076&notif_t=live_video_explicit
+13.     6 Jul 22 [2022中国音乐周] Erhu Overview from NAFA https://fb.watch/e4znlHYV9j/
+
 
 
 
