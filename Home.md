@@ -19,8 +19,8 @@ Here are some info that captured into videos. More to come later.
 12.	25 Jun 22 Wailing Waters River of Sorrow 江河水 demo https://youtu.be/KibBtoHN-CY 
 13.     6 Jul 22 [2022中国音乐周] Erhu Overview from NAFA https://fb.watch/e4znlHYV9j/
 14.     8 Jul 22 Erhu overview with Prof Lye https://youtu.be/jY0zBvizgf8
-15.     12 Jul 22 Zoom login for all Friday from 12 - 1pm Join Zoom Meeting https://us04web.zoom.us/j/5546955779?pwd=TmT8OswCF53SozLRdllgtEMGysEPOr.1 
-Meeting ID: 554 695 5779 
-Passcode: erhu 
+15.     12 Jul 22 Zoom login for all Friday from 12 - 1pm Join Zoom Meeting https://us04web.zoom.us/j/5546955779?pwd=TmT8OswCF53SozLRdllgtEMGysEPOr.1 Meeting ID: 554 695 5779 Passcode: erhu 
+
+
 
 
