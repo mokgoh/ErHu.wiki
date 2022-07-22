@@ -1,4 +1,4 @@
-Welcome to the ErHu wiki! Update on 21 Jul 22
+Welcome to the ErHu wiki! Update on 22 Jul 22
 
 The following videos were exported from E-learning system as there are comments that they do not like to login to another system. Do feel free to comments, suggest if there is any errors, improvements and needs. 
 Here are some info that captured into videos. More to come later. 
