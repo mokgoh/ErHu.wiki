@@ -20,4 +20,5 @@
 20.	28 Feb 23 Basic music reading 2 of 3 https://youtu.be/Z-i3QjDq-oQ
 21.	28 Feb 23 Basic music reading 3 of 3 https://youtu.be/48ZUv7LoXo4
 22.     28 Feb 23 Scale excel file [scale.xlsx](https://github.com/mokgoh/ErHu/files/10847312/scale.xlsx)
+23.     Music exam score purchase https://thetengacademy.com/grading/exam-details/music-scores
 
